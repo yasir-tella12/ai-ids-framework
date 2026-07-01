@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Logs
+logs/
+
+# Node
+node_modules/
+.next/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Models
+models/
+*.pkl
+*.joblib
+
+# Data
+data/raw/
+data/processed/
+data/captures/
+
+# PCAPs
+pcaps/
+*.pcap
+
+# Next.js
+dashboard/.next/
+dashboard/node_modules/
+
+# Data and captures
+data/
+pcaps/
+logs/
+
+# Python Model weights
+models/*.pkl
+models/*.json
+models/*.joblib
+
+# Node/Next.js dependencies and builds
+node_modules/
+.next/
+dashboard/.next/
+dashboard/node_modules/

@@ -1,0 +1,15 @@
+{
+  "-1": "Rare Attack (XSS / SQLi / Command Injection)",
+  "0":  "BENIGN",
+  "1":  "FTP-Patator",
+  "2":  "DoS Slowloris",
+  "3":  "DoS Slowhttptest",
+  "4":  "DoS Hulk",
+  "5":  "DoS GoldenEye",
+  "6":  "Heartbleed",
+  "7":  "Web Attack - Brute Force",
+  "10": "PortScan",
+  "11": "Bot",
+  "12": "Infiltration",
+  "14": "DDoS"
+}
